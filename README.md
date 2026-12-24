@@ -1,4 +1,6 @@
-# Windows Utility Hub
+# NeatExe: free portable Windows tools
+
+**Website: [neatexe.com](https://neatexe.com)**, with every tool, its download and its SHA-256 checksum.
 
 Free, small, portable Windows 10/11 tools — one problem, one `.exe`, no installer, no tracking.
 Every tool is open source in its own repository, with the released `.exe` and its SHA-256 checksum attached to a GitHub release, so you can read the code or build it yourself before running it.
